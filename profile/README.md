@@ -1,7 +1,7 @@
 Hyperdrift provides tailored growth solutions for founders.
 
-Say you’ve built a booking app for independent clinics. You want to talk to clinics that still ask patients to phone for an appointment. Traction, one of the apps we run on Hyperdrift OS, reads your website and researches businesses that might need what you’ve built. For each suggested clinic, you get the page behind the suggestion, a reason to get in touch and a first email you can edit. You choose who to contact.
+Traction is one of the apps we run on Hyperdrift OS. We use it for our own launch to find founders whose apps we could help grow. Traction shows us what each founder has built, links to the public page that suggests we could help and drafts a first email specific to their app. We check the page and decide whether we have something worth saying.
 
-What you hear shapes the work. If clinic owners tell you that filling cancellations matters more than taking bookings, we can help you test that idea before you build another feature.
+For your app, we start with the people you want to reach and what you want them to do. If you need your first customers, we can research that audience with you and write introductions in your voice. If people already sign up but few come back, we can connect your analytics, see where they stop and agree a change to test. We decide with you what to measure before the work starts.
 
 [Try Traction with your app](https://hyperdrift.io/traction) · [Explore our work](https://hyperdrift.io/work) · [Contact Hyperdrift](https://hyperdrift.io/contact)
